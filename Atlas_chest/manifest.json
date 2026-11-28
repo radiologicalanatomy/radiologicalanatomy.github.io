@@ -1,0 +1,2278 @@
+﻿[
+    {
+        "slice":  1,
+        "baseImage":  "slice_01_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_01_btn_01_mask.png",
+                            "centerXPercent":  50.68,
+                            "centerYPercent":  54.08,
+                            "pixelArea":  332
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_01_btn_02_mask.png",
+                            "centerXPercent":  51.51,
+                            "centerYPercent":  55.52,
+                            "pixelArea":  450
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_01_btn_03_mask.png",
+                            "centerXPercent":  51.22,
+                            "centerYPercent":  53.62,
+                            "pixelArea":  751
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_01_btn_04_mask.png",
+                            "centerXPercent":  50.27,
+                            "centerYPercent":  52.32,
+                            "pixelArea":  1615
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_01_btn_05_mask.png",
+                            "centerXPercent":  51.56,
+                            "centerYPercent":  51.85,
+                            "pixelArea":  1252
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_01_btn_06_mask.png",
+                            "centerXPercent":  52.31,
+                            "centerYPercent":  59.32,
+                            "pixelArea":  260
+                        }
+                    ]
+    },
+    {
+        "slice":  2,
+        "baseImage":  "slice_02_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_02_btn_01_mask.png",
+                            "centerXPercent":  50.45,
+                            "centerYPercent":  53.9,
+                            "pixelArea":  290
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_02_btn_02_mask.png",
+                            "centerXPercent":  51.64,
+                            "centerYPercent":  55.49,
+                            "pixelArea":  552
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_02_btn_03_mask.png",
+                            "centerXPercent":  50.43,
+                            "centerYPercent":  53.21,
+                            "pixelArea":  684
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_02_btn_04_mask.png",
+                            "centerXPercent":  50.51,
+                            "centerYPercent":  52.14,
+                            "pixelArea":  2032
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_02_btn_05_mask.png",
+                            "centerXPercent":  51.49,
+                            "centerYPercent":  52.36,
+                            "pixelArea":  943
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_02_btn_06_mask.png",
+                            "centerXPercent":  51.78,
+                            "centerYPercent":  59.24,
+                            "pixelArea":  491
+                        }
+                    ]
+    },
+    {
+        "slice":  3,
+        "baseImage":  "slice_03_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_03_btn_01_mask.png",
+                            "centerXPercent":  50.85,
+                            "centerYPercent":  54.08,
+                            "pixelArea":  286
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_03_btn_02_mask.png",
+                            "centerXPercent":  51.71,
+                            "centerYPercent":  56.35,
+                            "pixelArea":  553
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_03_btn_03_mask.png",
+                            "centerXPercent":  50.31,
+                            "centerYPercent":  52.89,
+                            "pixelArea":  658
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_03_btn_04_mask.png",
+                            "centerXPercent":  51.1,
+                            "centerYPercent":  51.66,
+                            "pixelArea":  2752
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_03_btn_05_mask.png",
+                            "centerXPercent":  51.43,
+                            "centerYPercent":  52.98,
+                            "pixelArea":  991
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_03_btn_06_mask.png",
+                            "centerXPercent":  51.4,
+                            "centerYPercent":  59.13,
+                            "pixelArea":  465
+                        }
+                    ]
+    },
+    {
+        "slice":  4,
+        "baseImage":  "slice_04_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_04_btn_01_mask.png",
+                            "centerXPercent":  51.19,
+                            "centerYPercent":  53.62,
+                            "pixelArea":  287
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_04_btn_02_mask.png",
+                            "centerXPercent":  51.9,
+                            "centerYPercent":  56.58,
+                            "pixelArea":  387
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_04_btn_03_mask.png",
+                            "centerXPercent":  51.63,
+                            "centerYPercent":  52.57,
+                            "pixelArea":  723
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_04_btn_04_mask.png",
+                            "centerXPercent":  51.63,
+                            "centerYPercent":  51.67,
+                            "pixelArea":  2509
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_04_btn_05_mask.png",
+                            "centerXPercent":  51.42,
+                            "centerYPercent":  53.51,
+                            "pixelArea":  817
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_04_btn_06_mask.png",
+                            "centerXPercent":  51.51,
+                            "centerYPercent":  58.72,
+                            "pixelArea":  470
+                        }
+                    ]
+    },
+    {
+        "slice":  5,
+        "baseImage":  "slice_05_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_05_btn_01_mask.png",
+                            "centerXPercent":  51.15,
+                            "centerYPercent":  53.32,
+                            "pixelArea":  472
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_05_btn_02_mask.png",
+                            "centerXPercent":  51.99,
+                            "centerYPercent":  57.33,
+                            "pixelArea":  557
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_05_btn_03_mask.png",
+                            "centerXPercent":  51.2,
+                            "centerYPercent":  52.46,
+                            "pixelArea":  847
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_05_btn_04_mask.png",
+                            "centerXPercent":  51.28,
+                            "centerYPercent":  50.81,
+                            "pixelArea":  1649
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_05_btn_05_mask.png",
+                            "centerXPercent":  51.3,
+                            "centerYPercent":  53.84,
+                            "pixelArea":  1021
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_05_btn_06_mask.png",
+                            "centerXPercent":  51.64,
+                            "centerYPercent":  58.21,
+                            "pixelArea":  469
+                        }
+                    ]
+    },
+    {
+        "slice":  6,
+        "baseImage":  "slice_06_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_06_btn_01_mask.png",
+                            "centerXPercent":  51.27,
+                            "centerYPercent":  52.59,
+                            "pixelArea":  467
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_06_btn_02_mask.png",
+                            "centerXPercent":  52.14,
+                            "centerYPercent":  57.72,
+                            "pixelArea":  569
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_06_btn_03_mask.png",
+                            "centerXPercent":  49.86,
+                            "centerYPercent":  52.28,
+                            "pixelArea":  730
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_06_btn_04_mask.png",
+                            "centerXPercent":  60.62,
+                            "centerYPercent":  62.09,
+                            "pixelArea":  3564
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_06_btn_05_mask.png",
+                            "centerXPercent":  43.13,
+                            "centerYPercent":  61.52,
+                            "pixelArea":  3236
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_06_btn_06_mask.png",
+                            "centerXPercent":  51.31,
+                            "centerYPercent":  54.27,
+                            "pixelArea":  1121
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_06_btn_07_mask.png",
+                            "centerXPercent":  51.43,
+                            "centerYPercent":  57.94,
+                            "pixelArea":  516
+                        }
+                    ]
+    },
+    {
+        "slice":  7,
+        "baseImage":  "slice_07_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_07_btn_01_mask.png",
+                            "centerXPercent":  51.41,
+                            "centerYPercent":  52.71,
+                            "pixelArea":  468
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_07_btn_02_mask.png",
+                            "centerXPercent":  52.03,
+                            "centerYPercent":  58.7,
+                            "pixelArea":  574
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_07_btn_03_mask.png",
+                            "centerXPercent":  52.14,
+                            "centerYPercent":  52.41,
+                            "pixelArea":  867
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_07_btn_04_mask.png",
+                            "centerXPercent":  61.71,
+                            "centerYPercent":  61.91,
+                            "pixelArea":  6977
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_07_btn_05_mask.png",
+                            "centerXPercent":  69.3,
+                            "centerYPercent":  56.19,
+                            "pixelArea":  2153
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_07_btn_06_mask.png",
+                            "centerXPercent":  55.87,
+                            "centerYPercent":  58.2,
+                            "pixelArea":  153
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_07_btn_07_mask.png",
+                            "centerXPercent":  42.73,
+                            "centerYPercent":  62.06,
+                            "pixelArea":  6427
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_07_btn_08_mask.png",
+                            "centerXPercent":  41.62,
+                            "centerYPercent":  56.28,
+                            "pixelArea":  1263
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_07_btn_09_mask.png",
+                            "centerXPercent":  50.9,
+                            "centerYPercent":  54.76,
+                            "pixelArea":  1018
+                        }
+                    ]
+    },
+    {
+        "slice":  8,
+        "baseImage":  "slice_08_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_08_btn_01_mask.png",
+                            "centerXPercent":  51.43,
+                            "centerYPercent":  52.7,
+                            "pixelArea":  431
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_08_btn_02_mask.png",
+                            "centerXPercent":  51.87,
+                            "centerYPercent":  58.94,
+                            "pixelArea":  592
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_08_btn_03_mask.png",
+                            "centerXPercent":  62.02,
+                            "centerYPercent":  62.25,
+                            "pixelArea":  9504
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_08_btn_04_mask.png",
+                            "centerXPercent":  56.42,
+                            "centerYPercent":  57.3,
+                            "pixelArea":  363
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_08_btn_05_mask.png",
+                            "centerXPercent":  69.55,
+                            "centerYPercent":  53.9,
+                            "pixelArea":  3462
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_08_btn_06_mask.png",
+                            "centerXPercent":  43.98,
+                            "centerYPercent":  52.42,
+                            "pixelArea":  524
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_08_btn_07_mask.png",
+                            "centerXPercent":  41.99,
+                            "centerYPercent":  62.3,
+                            "pixelArea":  8886
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_08_btn_08_mask.png",
+                            "centerXPercent":  46.55,
+                            "centerYPercent":  55.15,
+                            "pixelArea":  356
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_08_btn_09_mask.png",
+                            "centerXPercent":  51.21,
+                            "centerYPercent":  55.33,
+                            "pixelArea":  977
+                        }
+                    ]
+    },
+    {
+        "slice":  9,
+        "baseImage":  "slice_09_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_09_btn_01_mask.png",
+                            "centerXPercent":  52.16,
+                            "centerYPercent":  58.87,
+                            "pixelArea":  535
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_09_btn_02_mask.png",
+                            "centerXPercent":  54.31,
+                            "centerYPercent":  53.31,
+                            "pixelArea":  142
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_09_btn_03_mask.png",
+                            "centerXPercent":  62.92,
+                            "centerYPercent":  61.37,
+                            "pixelArea":  13518
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_09_btn_04_mask.png",
+                            "centerXPercent":  55.79,
+                            "centerYPercent":  57.18,
+                            "pixelArea":  235
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_09_btn_05_mask.png",
+                            "centerXPercent":  68.15,
+                            "centerYPercent":  52.88,
+                            "pixelArea":  3265
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_09_btn_06_mask.png",
+                            "centerXPercent":  48.85,
+                            "centerYPercent":  52.01,
+                            "pixelArea":  332
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_09_btn_07_mask.png",
+                            "centerXPercent":  40.99,
+                            "centerYPercent":  61.68,
+                            "pixelArea":  12315
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_09_btn_08_mask.png",
+                            "centerXPercent":  34.67,
+                            "centerYPercent":  55.42,
+                            "pixelArea":  1543
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_09_btn_09_mask.png",
+                            "centerXPercent":  34.42,
+                            "centerYPercent":  53.33,
+                            "pixelArea":  3423
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_09_btn_10_mask.png",
+                            "centerXPercent":  51.1,
+                            "centerYPercent":  55.51,
+                            "pixelArea":  1066
+                        }
+                    ]
+    },
+    {
+        "slice":  10,
+        "baseImage":  "slice_10_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_10_btn_01_mask.png",
+                            "centerXPercent":  51.82,
+                            "centerYPercent":  59.5,
+                            "pixelArea":  402
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_10_btn_02_mask.png",
+                            "centerXPercent":  49.25,
+                            "centerYPercent":  52.18,
+                            "pixelArea":  504
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_10_btn_03_mask.png",
+                            "centerXPercent":  53.78,
+                            "centerYPercent":  53.27,
+                            "pixelArea":  337
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_10_btn_04_mask.png",
+                            "centerXPercent":  63.39,
+                            "centerYPercent":  61.26,
+                            "pixelArea":  16404
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_10_btn_05_mask.png",
+                            "centerXPercent":  55.38,
+                            "centerYPercent":  57.36,
+                            "pixelArea":  343
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_10_btn_06_mask.png",
+                            "centerXPercent":  45.13,
+                            "centerYPercent":  52.65,
+                            "pixelArea":  752
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_10_btn_07_mask.png",
+                            "centerXPercent":  40.54,
+                            "centerYPercent":  61.85,
+                            "pixelArea":  14243
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_10_btn_08_mask.png",
+                            "centerXPercent":  51.09,
+                            "centerYPercent":  56,
+                            "pixelArea":  1100
+                        }
+                    ]
+    },
+    {
+        "slice":  11,
+        "baseImage":  "slice_11_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_11_btn_01_mask.png",
+                            "centerXPercent":  52.08,
+                            "centerYPercent":  60,
+                            "pixelArea":  606
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_11_btn_02_mask.png",
+                            "centerXPercent":  49.91,
+                            "centerYPercent":  52.02,
+                            "pixelArea":  492
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_11_btn_03_mask.png",
+                            "centerXPercent":  52.56,
+                            "centerYPercent":  49.92,
+                            "pixelArea":  2171
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_11_btn_04_mask.png",
+                            "centerXPercent":  53.19,
+                            "centerYPercent":  52.44,
+                            "pixelArea":  346
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_11_btn_05_mask.png",
+                            "centerXPercent":  64.34,
+                            "centerYPercent":  60.5,
+                            "pixelArea":  20320
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_11_btn_06_mask.png",
+                            "centerXPercent":  55.2,
+                            "centerYPercent":  57.17,
+                            "pixelArea":  341
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_11_btn_07_mask.png",
+                            "centerXPercent":  45.28,
+                            "centerYPercent":  52.38,
+                            "pixelArea":  727
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_11_btn_08_mask.png",
+                            "centerXPercent":  39.3,
+                            "centerYPercent":  60.94,
+                            "pixelArea":  17899
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_11_btn_09_mask.png",
+                            "centerXPercent":  50.76,
+                            "centerYPercent":  56.41,
+                            "pixelArea":  1134
+                        }
+                    ]
+    },
+    {
+        "slice":  12,
+        "baseImage":  "slice_12_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_12_btn_01_mask.png",
+                            "centerXPercent":  50.47,
+                            "centerYPercent":  52.24,
+                            "pixelArea":  337
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_12_btn_02_mask.png",
+                            "centerXPercent":  51.86,
+                            "centerYPercent":  60.33,
+                            "pixelArea":  649
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_12_btn_03_mask.png",
+                            "centerXPercent":  51.26,
+                            "centerYPercent":  49.47,
+                            "pixelArea":  2284
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_12_btn_04_mask.png",
+                            "centerXPercent":  53,
+                            "centerYPercent":  52.39,
+                            "pixelArea":  276
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_12_btn_05_mask.png",
+                            "centerXPercent":  63.63,
+                            "centerYPercent":  55.37,
+                            "pixelArea":  232
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_12_btn_06_mask.png",
+                            "centerXPercent":  55.43,
+                            "centerYPercent":  57.07,
+                            "pixelArea":  497
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_12_btn_07_mask.png",
+                            "centerXPercent":  46.02,
+                            "centerYPercent":  52.4,
+                            "pixelArea":  593
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_12_btn_08_mask.png",
+                            "centerXPercent":  38.01,
+                            "centerYPercent":  60.35,
+                            "pixelArea":  2012
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_12_btn_09_mask.png",
+                            "centerXPercent":  50.49,
+                            "centerYPercent":  56.6,
+                            "pixelArea":  1136
+                        }
+                    ]
+    },
+    {
+        "slice":  13,
+        "baseImage":  "slice_13_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_13_btn_01_mask.png",
+                            "centerXPercent":  55,
+                            "centerYPercent":  56.77,
+                            "pixelArea":  1752
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_13_btn_02_mask.png",
+                            "centerXPercent":  51.67,
+                            "centerYPercent":  60.79,
+                            "pixelArea":  537
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_13_btn_03_mask.png",
+                            "centerXPercent":  50.15,
+                            "centerYPercent":  49.54,
+                            "pixelArea":  1959
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_13_btn_04_mask.png",
+                            "centerXPercent":  63.95,
+                            "centerYPercent":  57.24,
+                            "pixelArea":  1077
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_13_btn_05_mask.png",
+                            "centerXPercent":  38.05,
+                            "centerYPercent":  59.94,
+                            "pixelArea":  24586
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_13_btn_06_mask.png",
+                            "centerXPercent":  46.21,
+                            "centerYPercent":  52,
+                            "pixelArea":  657
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_13_btn_07_mask.png",
+                            "centerXPercent":  50.41,
+                            "centerYPercent":  57.17,
+                            "pixelArea":  703
+                        }
+                    ]
+    },
+    {
+        "slice":  14,
+        "baseImage":  "slice_14_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_14_btn_01_mask.png",
+                            "centerXPercent":  54.28,
+                            "centerYPercent":  55.37,
+                            "pixelArea":  4321
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_14_btn_02_mask.png",
+                            "centerXPercent":  51.44,
+                            "centerYPercent":  60.48,
+                            "pixelArea":  527
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_14_btn_03_mask.png",
+                            "centerXPercent":  48.09,
+                            "centerYPercent":  49.74,
+                            "pixelArea":  688
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_14_btn_04_mask.png",
+                            "centerXPercent":  61.79,
+                            "centerYPercent":  54.36,
+                            "pixelArea":  381
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_14_btn_05_mask.png",
+                            "centerXPercent":  37.34,
+                            "centerYPercent":  58.87,
+                            "pixelArea":  27800
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_14_btn_06_mask.png",
+                            "centerXPercent":  46.22,
+                            "centerYPercent":  51.81,
+                            "pixelArea":  588
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_14_btn_07_mask.png",
+                            "centerXPercent":  50.01,
+                            "centerYPercent":  57.36,
+                            "pixelArea":  1056
+                        }
+                    ]
+    },
+    {
+        "slice":  15,
+        "baseImage":  "slice_15_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_15_btn_01_mask.png",
+                            "centerXPercent":  54.41,
+                            "centerYPercent":  55.54,
+                            "pixelArea":  6394
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_15_btn_02_mask.png",
+                            "centerXPercent":  51.4,
+                            "centerYPercent":  61.31,
+                            "pixelArea":  461
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_15_btn_03_mask.png",
+                            "centerXPercent":  65.94,
+                            "centerYPercent":  58.11,
+                            "pixelArea":  35615
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_15_btn_04_mask.png",
+                            "centerXPercent":  38.5,
+                            "centerYPercent":  51.11,
+                            "pixelArea":  825
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_15_btn_05_mask.png",
+                            "centerXPercent":  46.62,
+                            "centerYPercent":  52.2,
+                            "pixelArea":  1190
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_15_btn_06_mask.png",
+                            "centerXPercent":  49.82,
+                            "centerYPercent":  58.22,
+                            "pixelArea":  1108
+                        }
+                    ]
+    },
+    {
+        "slice":  16,
+        "baseImage":  "slice_16_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_16_btn_01_mask.png",
+                            "centerXPercent":  51.77,
+                            "centerYPercent":  50.61,
+                            "pixelArea":  2857
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_16_btn_02_mask.png",
+                            "centerXPercent":  46.66,
+                            "centerYPercent":  59.19,
+                            "pixelArea":  1405
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_16_btn_03_mask.png",
+                            "centerXPercent":  56.49,
+                            "centerYPercent":  62.7,
+                            "pixelArea":  1760
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_16_btn_04_mask.png",
+                            "centerXPercent":  51.4,
+                            "centerYPercent":  61.45,
+                            "pixelArea":  297
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_16_btn_05_mask.png",
+                            "centerXPercent":  66.61,
+                            "centerYPercent":  57.33,
+                            "pixelArea":  37238
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_16_btn_06_mask.png",
+                            "centerXPercent":  37.11,
+                            "centerYPercent":  57.82,
+                            "pixelArea":  34044
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_16_btn_07_mask.png",
+                            "centerXPercent":  46.21,
+                            "centerYPercent":  52.64,
+                            "pixelArea":  992
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_16_btn_08_mask.png",
+                            "centerXPercent":  49.69,
+                            "centerYPercent":  58.49,
+                            "pixelArea":  1426
+                        }
+                    ]
+    },
+    {
+        "slice":  17,
+        "baseImage":  "slice_17_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_17_btn_01_mask.png",
+                            "centerXPercent":  51.2,
+                            "centerYPercent":  50.13,
+                            "pixelArea":  2346
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_17_btn_02_mask.png",
+                            "centerXPercent":  56.41,
+                            "centerYPercent":  63.7,
+                            "pixelArea":  1163
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_17_btn_03_mask.png",
+                            "centerXPercent":  50.53,
+                            "centerYPercent":  61.53,
+                            "pixelArea":  575
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_17_btn_04_mask.png",
+                            "centerXPercent":  67.28,
+                            "centerYPercent":  56.64,
+                            "pixelArea":  38655
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_17_btn_05_mask.png",
+                            "centerXPercent":  52.39,
+                            "centerYPercent":  58.76,
+                            "pixelArea":  736
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_17_btn_06_mask.png",
+                            "centerXPercent":  57.61,
+                            "centerYPercent":  56.32,
+                            "pixelArea":  2663
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_17_btn_07_mask.png",
+                            "centerXPercent":  47.74,
+                            "centerYPercent":  57.94,
+                            "pixelArea":  780
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_17_btn_08_mask.png",
+                            "centerXPercent":  36.5,
+                            "centerYPercent":  57.32,
+                            "pixelArea":  36268
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_17_btn_09_mask.png",
+                            "centerXPercent":  46.09,
+                            "centerYPercent":  52.71,
+                            "pixelArea":  1150
+                        }
+                    ]
+    },
+    {
+        "slice":  18,
+        "baseImage":  "slice_18_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_18_btn_01_mask.png",
+                            "centerXPercent":  50.86,
+                            "centerYPercent":  48.7,
+                            "pixelArea":  2253
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_18_btn_02_mask.png",
+                            "centerXPercent":  56.65,
+                            "centerYPercent":  64.71,
+                            "pixelArea":  1381
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_18_btn_03_mask.png",
+                            "centerXPercent":  50.42,
+                            "centerYPercent":  61.7,
+                            "pixelArea":  498
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_18_btn_04_mask.png",
+                            "centerXPercent":  67.65,
+                            "centerYPercent":  56.43,
+                            "pixelArea":  38371
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_18_btn_05_mask.png",
+                            "centerXPercent":  53.87,
+                            "centerYPercent":  59.32,
+                            "pixelArea":  835
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_18_btn_06_mask.png",
+                            "centerXPercent":  58.72,
+                            "centerYPercent":  58.32,
+                            "pixelArea":  2715
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_18_btn_07_mask.png",
+                            "centerXPercent":  57.22,
+                            "centerYPercent":  51.44,
+                            "pixelArea":  2384
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_18_btn_08_mask.png",
+                            "centerXPercent":  36.68,
+                            "centerYPercent":  56.27,
+                            "pixelArea":  39760
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_18_btn_09_mask.png",
+                            "centerXPercent":  46.59,
+                            "centerYPercent":  57.86,
+                            "pixelArea":  1042
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_18_btn_10_mask.png",
+                            "centerXPercent":  46.06,
+                            "centerYPercent":  52.13,
+                            "pixelArea":  1336
+                        }
+                    ]
+    },
+    {
+        "slice":  19,
+        "baseImage":  "slice_19_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_19_btn_01_mask.png",
+                            "centerXPercent":  50.84,
+                            "centerYPercent":  49.07,
+                            "pixelArea":  2628
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_19_btn_02_mask.png",
+                            "centerXPercent":  55.95,
+                            "centerYPercent":  65,
+                            "pixelArea":  1385
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_19_btn_03_mask.png",
+                            "centerXPercent":  51.44,
+                            "centerYPercent":  61.44,
+                            "pixelArea":  675
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_19_btn_04_mask.png",
+                            "centerXPercent":  68.26,
+                            "centerYPercent":  56.29,
+                            "pixelArea":  38485
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_19_btn_05_mask.png",
+                            "centerXPercent":  54.91,
+                            "centerYPercent":  59.9,
+                            "pixelArea":  876
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_19_btn_06_mask.png",
+                            "centerXPercent":  59.59,
+                            "centerYPercent":  59.96,
+                            "pixelArea":  2509
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_19_btn_07_mask.png",
+                            "centerXPercent":  61.45,
+                            "centerYPercent":  56.3,
+                            "pixelArea":  586
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_19_btn_08_mask.png",
+                            "centerXPercent":  57.65,
+                            "centerYPercent":  49.86,
+                            "pixelArea":  3869
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_19_btn_09_mask.png",
+                            "centerXPercent":  36.09,
+                            "centerYPercent":  56.81,
+                            "pixelArea":  40055
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_19_btn_10_mask.png",
+                            "centerXPercent":  46.3,
+                            "centerYPercent":  58.33,
+                            "pixelArea":  744
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_19_btn_11_mask.png",
+                            "centerXPercent":  51.98,
+                            "centerYPercent":  54.98,
+                            "pixelArea":  2901
+                        },
+                        {
+                            "buttonIndex":  12,
+                            "maskImage":  "slice_19_btn_12_mask.png",
+                            "centerXPercent":  45.98,
+                            "centerYPercent":  52.37,
+                            "pixelArea":  1368
+                        }
+                    ]
+    },
+    {
+        "slice":  20,
+        "baseImage":  "slice_20_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_20_btn_01_mask.png",
+                            "centerXPercent":  50.79,
+                            "centerYPercent":  48.19,
+                            "pixelArea":  2351
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_20_btn_02_mask.png",
+                            "centerXPercent":  56.31,
+                            "centerYPercent":  64.6,
+                            "pixelArea":  1260
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_20_btn_03_mask.png",
+                            "centerXPercent":  51.45,
+                            "centerYPercent":  60.57,
+                            "pixelArea":  460
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_20_btn_04_mask.png",
+                            "centerXPercent":  62.77,
+                            "centerYPercent":  62.39,
+                            "pixelArea":  735
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_20_btn_05_mask.png",
+                            "centerXPercent":  64.95,
+                            "centerYPercent":  57.18,
+                            "pixelArea":  983
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_20_btn_06_mask.png",
+                            "centerXPercent":  56.78,
+                            "centerYPercent":  60.16,
+                            "pixelArea":  681
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_20_btn_07_mask.png",
+                            "centerXPercent":  60.11,
+                            "centerYPercent":  57.34,
+                            "pixelArea":  831
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_20_btn_08_mask.png",
+                            "centerXPercent":  58.33,
+                            "centerYPercent":  47.68,
+                            "pixelArea":  2780
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_20_btn_09_mask.png",
+                            "centerXPercent":  34.75,
+                            "centerYPercent":  55.38,
+                            "pixelArea":  1287
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_20_btn_10_mask.png",
+                            "centerXPercent":  45.26,
+                            "centerYPercent":  58.23,
+                            "pixelArea":  514
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_20_btn_11_mask.png",
+                            "centerXPercent":  52.46,
+                            "centerYPercent":  54.36,
+                            "pixelArea":  4325
+                        },
+                        {
+                            "buttonIndex":  12,
+                            "maskImage":  "slice_20_btn_12_mask.png",
+                            "centerXPercent":  42.4,
+                            "centerYPercent":  53.35,
+                            "pixelArea":  474
+                        },
+                        {
+                            "buttonIndex":  13,
+                            "maskImage":  "slice_20_btn_13_mask.png",
+                            "centerXPercent":  46.27,
+                            "centerYPercent":  52.03,
+                            "pixelArea":  1079
+                        }
+                    ]
+    },
+    {
+        "slice":  21,
+        "baseImage":  "slice_21_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_21_btn_01_mask.png",
+                            "centerXPercent":  50.79,
+                            "centerYPercent":  49.47,
+                            "pixelArea":  2219
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_21_btn_02_mask.png",
+                            "centerXPercent":  56.52,
+                            "centerYPercent":  64.98,
+                            "pixelArea":  1361
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_21_btn_03_mask.png",
+                            "centerXPercent":  51.04,
+                            "centerYPercent":  61.45,
+                            "pixelArea":  603
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_21_btn_04_mask.png",
+                            "centerXPercent":  63.26,
+                            "centerYPercent":  63.24,
+                            "pixelArea":  470
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_21_btn_05_mask.png",
+                            "centerXPercent":  62.77,
+                            "centerYPercent":  55.22,
+                            "pixelArea":  1250
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_21_btn_06_mask.png",
+                            "centerXPercent":  58.06,
+                            "centerYPercent":  60.76,
+                            "pixelArea":  693
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_21_btn_07_mask.png",
+                            "centerXPercent":  59.85,
+                            "centerYPercent":  58.23,
+                            "pixelArea":  1018
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_21_btn_08_mask.png",
+                            "centerXPercent":  62.55,
+                            "centerYPercent":  59.5,
+                            "pixelArea":  578
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_21_btn_09_mask.png",
+                            "centerXPercent":  58.11,
+                            "centerYPercent":  47.28,
+                            "pixelArea":  3153
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_21_btn_10_mask.png",
+                            "centerXPercent":  44.58,
+                            "centerYPercent":  56.48,
+                            "pixelArea":  1735
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_21_btn_11_mask.png",
+                            "centerXPercent":  37.25,
+                            "centerYPercent":  53.77,
+                            "pixelArea":  952
+                        },
+                        {
+                            "buttonIndex":  12,
+                            "maskImage":  "slice_21_btn_12_mask.png",
+                            "centerXPercent":  44.61,
+                            "centerYPercent":  58.29,
+                            "pixelArea":  485
+                        },
+                        {
+                            "buttonIndex":  13,
+                            "maskImage":  "slice_21_btn_13_mask.png",
+                            "centerXPercent":  48.26,
+                            "centerYPercent":  56.16,
+                            "pixelArea":  1057
+                        },
+                        {
+                            "buttonIndex":  14,
+                            "maskImage":  "slice_21_btn_14_mask.png",
+                            "centerXPercent":  42.57,
+                            "centerYPercent":  53.07,
+                            "pixelArea":  456
+                        },
+                        {
+                            "buttonIndex":  15,
+                            "maskImage":  "slice_21_btn_15_mask.png",
+                            "centerXPercent":  46.2,
+                            "centerYPercent":  52.06,
+                            "pixelArea":  929
+                        }
+                    ]
+    },
+    {
+        "slice":  22,
+        "baseImage":  "slice_22_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_22_btn_01_mask.png",
+                            "centerXPercent":  51.63,
+                            "centerYPercent":  49.64,
+                            "pixelArea":  2058
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_22_btn_02_mask.png",
+                            "centerXPercent":  56.45,
+                            "centerYPercent":  64.7,
+                            "pixelArea":  1211
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_22_btn_03_mask.png",
+                            "centerXPercent":  51.43,
+                            "centerYPercent":  61.55,
+                            "pixelArea":  581
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_22_btn_04_mask.png",
+                            "centerXPercent":  63.66,
+                            "centerYPercent":  63.43,
+                            "pixelArea":  502
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_22_btn_05_mask.png",
+                            "centerXPercent":  63.82,
+                            "centerYPercent":  54.05,
+                            "pixelArea":  2559
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_22_btn_06_mask.png",
+                            "centerXPercent":  58.57,
+                            "centerYPercent":  59.35,
+                            "pixelArea":  1628
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_22_btn_07_mask.png",
+                            "centerXPercent":  57.74,
+                            "centerYPercent":  46.08,
+                            "pixelArea":  4202
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_22_btn_08_mask.png",
+                            "centerXPercent":  48.5,
+                            "centerYPercent":  43.69,
+                            "pixelArea":  1877
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_22_btn_09_mask.png",
+                            "centerXPercent":  43.21,
+                            "centerYPercent":  56.47,
+                            "pixelArea":  2163
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_22_btn_10_mask.png",
+                            "centerXPercent":  35.56,
+                            "centerYPercent":  55.92,
+                            "pixelArea":  45992
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_22_btn_11_mask.png",
+                            "centerXPercent":  42.57,
+                            "centerYPercent":  53.38,
+                            "pixelArea":  745
+                        },
+                        {
+                            "buttonIndex":  12,
+                            "maskImage":  "slice_22_btn_12_mask.png",
+                            "centerXPercent":  46.79,
+                            "centerYPercent":  51.42,
+                            "pixelArea":  906
+                        }
+                    ]
+    },
+    {
+        "slice":  23,
+        "baseImage":  "slice_23_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_23_btn_01_mask.png",
+                            "centerXPercent":  53.49,
+                            "centerYPercent":  48.93,
+                            "pixelArea":  3499
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_23_btn_02_mask.png",
+                            "centerXPercent":  56.52,
+                            "centerYPercent":  64.58,
+                            "pixelArea":  1307
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_23_btn_03_mask.png",
+                            "centerXPercent":  50.21,
+                            "centerYPercent":  61.4,
+                            "pixelArea":  627
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_23_btn_04_mask.png",
+                            "centerXPercent":  55.28,
+                            "centerYPercent":  56.72,
+                            "pixelArea":  6009
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_23_btn_05_mask.png",
+                            "centerXPercent":  66.91,
+                            "centerYPercent":  53.52,
+                            "pixelArea":  1952
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_23_btn_06_mask.png",
+                            "centerXPercent":  46.77,
+                            "centerYPercent":  44.62,
+                            "pixelArea":  1790
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_23_btn_07_mask.png",
+                            "centerXPercent":  40.34,
+                            "centerYPercent":  56.99,
+                            "pixelArea":  722
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_23_btn_08_mask.png",
+                            "centerXPercent":  38.53,
+                            "centerYPercent":  50.6,
+                            "pixelArea":  1597
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_23_btn_09_mask.png",
+                            "centerXPercent":  44.31,
+                            "centerYPercent":  54.02,
+                            "pixelArea":  1358
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_23_btn_10_mask.png",
+                            "centerXPercent":  58.77,
+                            "centerYPercent":  43.36,
+                            "pixelArea":  2879
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_23_btn_11_mask.png",
+                            "centerXPercent":  46.73,
+                            "centerYPercent":  50.45,
+                            "pixelArea":  1360
+                        }
+                    ]
+    },
+    {
+        "slice":  24,
+        "baseImage":  "slice_24_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_24_btn_01_mask.png",
+                            "centerXPercent":  54.89,
+                            "centerYPercent":  48.83,
+                            "pixelArea":  3126
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_24_btn_02_mask.png",
+                            "centerXPercent":  56.42,
+                            "centerYPercent":  64.73,
+                            "pixelArea":  1322
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_24_btn_03_mask.png",
+                            "centerXPercent":  50.23,
+                            "centerYPercent":  61.62,
+                            "pixelArea":  477
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_24_btn_04_mask.png",
+                            "centerXPercent":  53.88,
+                            "centerYPercent":  56.18,
+                            "pixelArea":  7105
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_24_btn_05_mask.png",
+                            "centerXPercent":  59.89,
+                            "centerYPercent":  62.14,
+                            "pixelArea":  681
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_24_btn_06_mask.png",
+                            "centerXPercent":  68.14,
+                            "centerYPercent":  52.43,
+                            "pixelArea":  1434
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_24_btn_07_mask.png",
+                            "centerXPercent":  64.37,
+                            "centerYPercent":  49,
+                            "pixelArea":  3430
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_24_btn_08_mask.png",
+                            "centerXPercent":  46.06,
+                            "centerYPercent":  46.62,
+                            "pixelArea":  4663
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_24_btn_09_mask.png",
+                            "centerXPercent":  39.31,
+                            "centerYPercent":  58.45,
+                            "pixelArea":  575
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_24_btn_10_mask.png",
+                            "centerXPercent":  34.32,
+                            "centerYPercent":  51.34,
+                            "pixelArea":  2071
+                        },
+                        {
+                            "buttonIndex":  11,
+                            "maskImage":  "slice_24_btn_11_mask.png",
+                            "centerXPercent":  43.76,
+                            "centerYPercent":  54.27,
+                            "pixelArea":  681
+                        },
+                        {
+                            "buttonIndex":  12,
+                            "maskImage":  "slice_24_btn_12_mask.png",
+                            "centerXPercent":  58.43,
+                            "centerYPercent":  41.81,
+                            "pixelArea":  4384
+                        }
+                    ]
+    },
+    {
+        "slice":  25,
+        "baseImage":  "slice_25_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_25_btn_01_mask.png",
+                            "centerXPercent":  56.32,
+                            "centerYPercent":  64.49,
+                            "pixelArea":  1338
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_25_btn_02_mask.png",
+                            "centerXPercent":  50.26,
+                            "centerYPercent":  61.76,
+                            "pixelArea":  591
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_25_btn_03_mask.png",
+                            "centerXPercent":  54.26,
+                            "centerYPercent":  56.46,
+                            "pixelArea":  8653
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_25_btn_04_mask.png",
+                            "centerXPercent":  62.54,
+                            "centerYPercent":  61.86,
+                            "pixelArea":  1647
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_25_btn_05_mask.png",
+                            "centerXPercent":  68.12,
+                            "centerYPercent":  51.23,
+                            "pixelArea":  3686
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_25_btn_06_mask.png",
+                            "centerXPercent":  64.15,
+                            "centerYPercent":  48.34,
+                            "pixelArea":  9860
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_25_btn_07_mask.png",
+                            "centerXPercent":  46.21,
+                            "centerYPercent":  46.61,
+                            "pixelArea":  5424
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_25_btn_08_mask.png",
+                            "centerXPercent":  35.5,
+                            "centerYPercent":  55.39,
+                            "pixelArea":  3267
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_25_btn_09_mask.png",
+                            "centerXPercent":  56.52,
+                            "centerYPercent":  41.11,
+                            "pixelArea":  6960
+                        }
+                    ]
+    },
+    {
+        "slice":  26,
+        "baseImage":  "slice_26_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_26_btn_01_mask.png",
+                            "centerXPercent":  56.33,
+                            "centerYPercent":  64.11,
+                            "pixelArea":  1072
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_26_btn_02_mask.png",
+                            "centerXPercent":  50.34,
+                            "centerYPercent":  61.51,
+                            "pixelArea":  486
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_26_btn_03_mask.png",
+                            "centerXPercent":  54.1,
+                            "centerYPercent":  56.35,
+                            "pixelArea":  6826
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_26_btn_04_mask.png",
+                            "centerXPercent":  62.34,
+                            "centerYPercent":  62.46,
+                            "pixelArea":  637
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_26_btn_05_mask.png",
+                            "centerXPercent":  69.84,
+                            "centerYPercent":  52.87,
+                            "pixelArea":  6888
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_26_btn_06_mask.png",
+                            "centerXPercent":  63.98,
+                            "centerYPercent":  48.35,
+                            "pixelArea":  15106
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_26_btn_07_mask.png",
+                            "centerXPercent":  46.11,
+                            "centerYPercent":  45.38,
+                            "pixelArea":  6064
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_26_btn_08_mask.png",
+                            "centerXPercent":  44.17,
+                            "centerYPercent":  58.66,
+                            "pixelArea":  1235
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_26_btn_09_mask.png",
+                            "centerXPercent":  38.6,
+                            "centerYPercent":  51.45,
+                            "pixelArea":  2051
+                        },
+                        {
+                            "buttonIndex":  10,
+                            "maskImage":  "slice_26_btn_10_mask.png",
+                            "centerXPercent":  55.34,
+                            "centerYPercent":  40.64,
+                            "pixelArea":  5506
+                        }
+                    ]
+    },
+    {
+        "slice":  27,
+        "baseImage":  "slice_27_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_27_btn_01_mask.png",
+                            "centerXPercent":  56.09,
+                            "centerYPercent":  63.81,
+                            "pixelArea":  1026
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_27_btn_02_mask.png",
+                            "centerXPercent":  50.67,
+                            "centerYPercent":  60.64,
+                            "pixelArea":  488
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_27_btn_03_mask.png",
+                            "centerXPercent":  55.19,
+                            "centerYPercent":  56.11,
+                            "pixelArea":  7173
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_27_btn_04_mask.png",
+                            "centerXPercent":  71.74,
+                            "centerYPercent":  59.3,
+                            "pixelArea":  37481
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_27_btn_05_mask.png",
+                            "centerXPercent":  65.36,
+                            "centerYPercent":  46.67,
+                            "pixelArea":  13175
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_27_btn_06_mask.png",
+                            "centerXPercent":  46.54,
+                            "centerYPercent":  47.08,
+                            "pixelArea":  5052
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_27_btn_07_mask.png",
+                            "centerXPercent":  34.29,
+                            "centerYPercent":  54.71,
+                            "pixelArea":  2471
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_27_btn_08_mask.png",
+                            "centerXPercent":  56.07,
+                            "centerYPercent":  41.06,
+                            "pixelArea":  8382
+                        }
+                    ]
+    },
+    {
+        "slice":  28,
+        "baseImage":  "slice_28_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_28_btn_01_mask.png",
+                            "centerXPercent":  56.27,
+                            "centerYPercent":  63.25,
+                            "pixelArea":  1065
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_28_btn_02_mask.png",
+                            "centerXPercent":  50.86,
+                            "centerYPercent":  60.1,
+                            "pixelArea":  630
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_28_btn_03_mask.png",
+                            "centerXPercent":  47.08,
+                            "centerYPercent":  52.1,
+                            "pixelArea":  1430
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_28_btn_04_mask.png",
+                            "centerXPercent":  54,
+                            "centerYPercent":  56.32,
+                            "pixelArea":  4337
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_28_btn_05_mask.png",
+                            "centerXPercent":  72.15,
+                            "centerYPercent":  44.1,
+                            "pixelArea":  4439
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_28_btn_06_mask.png",
+                            "centerXPercent":  65.77,
+                            "centerYPercent":  47.41,
+                            "pixelArea":  17270
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_28_btn_07_mask.png",
+                            "centerXPercent":  47.14,
+                            "centerYPercent":  48.05,
+                            "pixelArea":  3279
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_28_btn_08_mask.png",
+                            "centerXPercent":  34.39,
+                            "centerYPercent":  55.04,
+                            "pixelArea":  54119
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_28_btn_09_mask.png",
+                            "centerXPercent":  55.68,
+                            "centerYPercent":  40.5,
+                            "pixelArea":  10724
+                        }
+                    ]
+    },
+    {
+        "slice":  29,
+        "baseImage":  "slice_29_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_29_btn_01_mask.png",
+                            "centerXPercent":  55.13,
+                            "centerYPercent":  54.47,
+                            "pixelArea":  1227
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_29_btn_02_mask.png",
+                            "centerXPercent":  56.12,
+                            "centerYPercent":  62.73,
+                            "pixelArea":  1061
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_29_btn_03_mask.png",
+                            "centerXPercent":  51.69,
+                            "centerYPercent":  59.02,
+                            "pixelArea":  448
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_29_btn_04_mask.png",
+                            "centerXPercent":  47.32,
+                            "centerYPercent":  53.03,
+                            "pixelArea":  1942
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_29_btn_05_mask.png",
+                            "centerXPercent":  72.2,
+                            "centerYPercent":  60.72,
+                            "pixelArea":  37270
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_29_btn_06_mask.png",
+                            "centerXPercent":  65.83,
+                            "centerYPercent":  47.72,
+                            "pixelArea":  17364
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_29_btn_07_mask.png",
+                            "centerXPercent":  46.55,
+                            "centerYPercent":  48.28,
+                            "pixelArea":  1777
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_29_btn_08_mask.png",
+                            "centerXPercent":  34.29,
+                            "centerYPercent":  54.65,
+                            "pixelArea":  54763
+                        },
+                        {
+                            "buttonIndex":  9,
+                            "maskImage":  "slice_29_btn_09_mask.png",
+                            "centerXPercent":  55.52,
+                            "centerYPercent":  41.44,
+                            "pixelArea":  10992
+                        }
+                    ]
+    },
+    {
+        "slice":  30,
+        "baseImage":  "slice_30_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_30_btn_01_mask.png",
+                            "centerXPercent":  55.69,
+                            "centerYPercent":  62.22,
+                            "pixelArea":  1271
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_30_btn_02_mask.png",
+                            "centerXPercent":  52.91,
+                            "centerYPercent":  58.1,
+                            "pixelArea":  1132
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_30_btn_03_mask.png",
+                            "centerXPercent":  46.05,
+                            "centerYPercent":  52.63,
+                            "pixelArea":  2279
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_30_btn_04_mask.png",
+                            "centerXPercent":  71.71,
+                            "centerYPercent":  60.15,
+                            "pixelArea":  41231
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_30_btn_05_mask.png",
+                            "centerXPercent":  64.88,
+                            "centerYPercent":  48.07,
+                            "pixelArea":  14383
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_30_btn_06_mask.png",
+                            "centerXPercent":  40.92,
+                            "centerYPercent":  47.46,
+                            "pixelArea":  3869
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_30_btn_07_mask.png",
+                            "centerXPercent":  56.03,
+                            "centerYPercent":  41.75,
+                            "pixelArea":  11248
+                        }
+                    ]
+    },
+    {
+        "slice":  31,
+        "baseImage":  "slice_31_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_31_btn_01_mask.png",
+                            "centerXPercent":  55.61,
+                            "centerYPercent":  61.36,
+                            "pixelArea":  1173
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_31_btn_02_mask.png",
+                            "centerXPercent":  52.78,
+                            "centerYPercent":  56.68,
+                            "pixelArea":  985
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_31_btn_03_mask.png",
+                            "centerXPercent":  45.19,
+                            "centerYPercent":  51.83,
+                            "pixelArea":  2947
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_31_btn_04_mask.png",
+                            "centerXPercent":  71.73,
+                            "centerYPercent":  55.95,
+                            "pixelArea":  668
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_31_btn_05_mask.png",
+                            "centerXPercent":  66.68,
+                            "centerYPercent":  46.24,
+                            "pixelArea":  9912
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_31_btn_06_mask.png",
+                            "centerXPercent":  39.44,
+                            "centerYPercent":  50.48,
+                            "pixelArea":  795
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_31_btn_07_mask.png",
+                            "centerXPercent":  58.89,
+                            "centerYPercent":  40.54,
+                            "pixelArea":  7259
+                        }
+                    ]
+    },
+    {
+        "slice":  32,
+        "baseImage":  "slice_32_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_32_btn_01_mask.png",
+                            "centerXPercent":  55.32,
+                            "centerYPercent":  60.77,
+                            "pixelArea":  1523
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_32_btn_02_mask.png",
+                            "centerXPercent":  53.19,
+                            "centerYPercent":  55.98,
+                            "pixelArea":  1046
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_32_btn_03_mask.png",
+                            "centerXPercent":  44.9,
+                            "centerYPercent":  51.71,
+                            "pixelArea":  2116
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_32_btn_04_mask.png",
+                            "centerXPercent":  71.87,
+                            "centerYPercent":  62.69,
+                            "pixelArea":  886
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_32_btn_05_mask.png",
+                            "centerXPercent":  65.9,
+                            "centerYPercent":  48.81,
+                            "pixelArea":  6898
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_32_btn_06_mask.png",
+                            "centerXPercent":  28.63,
+                            "centerYPercent":  49.66,
+                            "pixelArea":  1295
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_32_btn_07_mask.png",
+                            "centerXPercent":  58.04,
+                            "centerYPercent":  41.64,
+                            "pixelArea":  8065
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_32_btn_08_mask.png",
+                            "centerXPercent":  72.28,
+                            "centerYPercent":  61.67,
+                            "pixelArea":  6026
+                        }
+                    ]
+    },
+    {
+        "slice":  33,
+        "baseImage":  "slice_33_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_33_btn_01_mask.png",
+                            "centerXPercent":  54.98,
+                            "centerYPercent":  60.61,
+                            "pixelArea":  1289
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_33_btn_02_mask.png",
+                            "centerXPercent":  53.9,
+                            "centerYPercent":  54.26,
+                            "pixelArea":  1172
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_33_btn_03_mask.png",
+                            "centerXPercent":  45.16,
+                            "centerYPercent":  52.41,
+                            "pixelArea":  1031
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_33_btn_04_mask.png",
+                            "centerXPercent":  72.27,
+                            "centerYPercent":  60.53,
+                            "pixelArea":  1332
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_33_btn_05_mask.png",
+                            "centerXPercent":  51.5,
+                            "centerYPercent":  44.51,
+                            "pixelArea":  40549
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_33_btn_06_mask.png",
+                            "centerXPercent":  31.6,
+                            "centerYPercent":  49.94,
+                            "pixelArea":  2278
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_33_btn_07_mask.png",
+                            "centerXPercent":  73.19,
+                            "centerYPercent":  63.35,
+                            "pixelArea":  10102
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_33_btn_08_mask.png",
+                            "centerXPercent":  66.05,
+                            "centerYPercent":  56.28,
+                            "pixelArea":  6864
+                        }
+                    ]
+    },
+    {
+        "slice":  34,
+        "baseImage":  "slice_34_base.png",
+        "buttons":  [
+                        {
+                            "buttonIndex":  1,
+                            "maskImage":  "slice_34_btn_01_mask.png",
+                            "centerXPercent":  54.98,
+                            "centerYPercent":  60.61,
+                            "pixelArea":  1289
+                        },
+                        {
+                            "buttonIndex":  2,
+                            "maskImage":  "slice_34_btn_02_mask.png",
+                            "centerXPercent":  53.9,
+                            "centerYPercent":  54.26,
+                            "pixelArea":  1172
+                        },
+                        {
+                            "buttonIndex":  3,
+                            "maskImage":  "slice_34_btn_03_mask.png",
+                            "centerXPercent":  45.16,
+                            "centerYPercent":  52.41,
+                            "pixelArea":  1031
+                        },
+                        {
+                            "buttonIndex":  4,
+                            "maskImage":  "slice_34_btn_04_mask.png",
+                            "centerXPercent":  72.27,
+                            "centerYPercent":  60.53,
+                            "pixelArea":  1332
+                        },
+                        {
+                            "buttonIndex":  5,
+                            "maskImage":  "slice_34_btn_05_mask.png",
+                            "centerXPercent":  51.5,
+                            "centerYPercent":  44.51,
+                            "pixelArea":  40549
+                        },
+                        {
+                            "buttonIndex":  6,
+                            "maskImage":  "slice_34_btn_06_mask.png",
+                            "centerXPercent":  31.6,
+                            "centerYPercent":  49.94,
+                            "pixelArea":  2278
+                        },
+                        {
+                            "buttonIndex":  7,
+                            "maskImage":  "slice_34_btn_07_mask.png",
+                            "centerXPercent":  73.19,
+                            "centerYPercent":  63.35,
+                            "pixelArea":  10102
+                        },
+                        {
+                            "buttonIndex":  8,
+                            "maskImage":  "slice_34_btn_08_mask.png",
+                            "centerXPercent":  66.05,
+                            "centerYPercent":  56.28,
+                            "pixelArea":  6864
+                        }
+                    ]
+    }
+]
